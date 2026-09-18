@@ -1,0 +1,12 @@
+[terminal.shell]
+program = "zellij"
+
+[[keyboard.bindings]]
+key = "F11"
+action = "ToggleFullscreen"
+
+[font]
+normal = { family = "0xProto Nerd Font Mono" }
+bold = { family = "0xProto Nerd Font Mono", style = "Bold" }
+italic = { family = "0xProto Nerd Font Mono", style = "Italic" }
+size = 13.0

@@ -1,0 +1,2 @@
+- `.tmux.conf` in folder ~/.tmux.conf
+- Apply config: `tmux source-file ~/.tmux.conf`

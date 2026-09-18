@@ -1,0 +1,37 @@
+return {
+  -- {
+  --   "sudo-tee/opencode.nvim",
+  --   event = "VeryLazy",
+  --   cmd = { "OpenCode" },
+  --   keys = {
+  --     { "<M-b>", "<cmd>Opencode open input<cr>", desc = "Open Code" },
+  --   },
+  --   config = function()
+  --     require("opencode").setup({})
+  --   end,
+  --   dependencies = {
+  --     { "nvim-lua/plenary.nvim", version = "*" },
+  --     {
+  --       "MeanderingProgrammer/render-markdown.nvim",
+  --       version = "*",
+  --       dependencies = {
+  --         "nvim-treesitter/nvim-treesitter",
+  --       },
+  --       opts = {
+  --         anti_conceal = { enabled = false },
+  --         file_types = { 'markdown', 'opencode_output' },
+  --       },
+  --       ft = { 'markdown', 'Avante', 'copilot-chat', 'opencode_output' },
+  --     },
+  --     -- Optional, for file mentions and commands completion, pick only one
+  --     { "saghen/blink.cmp", version = "*" },
+  --     -- 'hrsh7th/nvim-cmp',
+  --
+  --     -- Optional, for file mentions picker, pick only one
+  --     'folke/snacks.nvim',
+  --     -- 'nvim-telescope/telescope.nvim',
+  --     -- 'ibhagwan/fzf-lua',
+  --     -- 'nvim_mini/mini.nvim',
+  --   },
+  -- }
+}
