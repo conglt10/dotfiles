@@ -1,5 +1,6 @@
 [terminal.shell]
-program = "zellij"
+program = "wsl.exe"
+args = ["-d", "Ubuntu", "--cd", "~"]
 
 [[keyboard.bindings]]
 key = "F11"
@@ -9,4 +10,4 @@ action = "ToggleFullscreen"
 normal = { family = "0xProto Nerd Font Mono" }
 bold = { family = "0xProto Nerd Font Mono", style = "Bold" }
 italic = { family = "0xProto Nerd Font Mono", style = "Italic" }
-size = 13.0
+size = 12.0
